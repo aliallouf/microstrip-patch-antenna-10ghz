@@ -1,0 +1,1368 @@
+$begin 'Solution'
+	$begin 'NetworkDataSolution'
+		ObjectType='Modal'
+		SolutionType='DiscreteSweep'
+		Name='Discrete Sweep'
+		AdaptivePass=-1
+		$begin 'Frequencies'
+			$begin 'DataPoint'
+				Frequency=9000000000
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.7079971183611148, -0.02513417992504624)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.07489155627149, 1.460409556274551)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06313084244056927, 1.431201234341992)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9045454545.454542
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.6990586957021114, 0.03424302354908683)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.08169428843609, 1.478767994557871)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06363990806626112, 1.431330916735563)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9090909090.90909
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.6845232114192367, 0.09277090897116858)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.08857817457655, 1.497188370341291)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06414605389218657, 1.431459825855477)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9136363636.36364
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.6642996546538157, 0.1499275827587777)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.09552810149377, 1.515667226280577)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.0646492482583413, 1.431588079954065)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9181818181.81818
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.6383167728833518, 0.2051372805694778)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.10258116292595, 1.534206691826124)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.0651493552869206, 1.431715812892159)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9227272727.27273
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.6065361992404453, 0.2577696756076535)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.10969541454604, 1.552800532872576)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06564640276528652, 1.431843142918811)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9272727272.72727
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.5689571009059, 0.3071199314277435)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.1168687303847, 1.571446666617768)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06614034174616394, 1.431970199107018)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9318181818.18182
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.5256380135204609, 0.3524044461111006)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.12413700584794, 1.590147412756531)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06663104150365079, 1.432097119482504)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9363636363.636362
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.4767142577090704, 0.3927364490899618)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.1314589852151, 1.608896432962303)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06711854157947554, 1.432224029772579)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9409090909.09091
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.4224351456760369, 0.4271183163681569)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.13884465070294, 1.627693193076197)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06760277296216197, 1.432351067219973)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9454545454.54546
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.3632114936010437, 0.4544278633577638)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.14627911995169, 1.646534233015582)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06808372628246497, 1.432478363969205)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9500000000
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.2996779797281924, 0.4734133928285431)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.1537954279702, 1.665422139266321)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06856127993851882, 1.4326060698866)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9545454545.454542
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.2327838197531571, 0.4827057527220555)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.16135368361855, 1.684350484245304)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06903548944490165, 1.432734316604009)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9590909090.90909
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.1639055700075943, 0.4808627001006588)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.16896304247372, 1.703318904195243)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06950629676120596, 1.432863248284584)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9636363636.36364
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.09498327080406982, 0.4664641943744352)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.17661973250541, 1.722325566273652)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.06997367695336595, 1.432993009297633)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9681818181.81818
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.02866607200574886, 0.4382904648712244)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.18432056232, 1.741368665716646)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.0704376074936235, 1.433123743859903)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9727272727.27273
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.03157105076516217, 0.3956193128209725)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.19206158412079, 1.760446446623336)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07089807004020782, 1.433255599478018)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9772727272.727272
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.08141624615637998, 0.3386608212136222)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.1998389089292, 1.779557192919357)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07135504939977586, 1.43338872443581)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9818181818.18182
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.115923388171325, 0.2691281622167617)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.20764809473848, 1.798699246027953)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07180853442253997, 1.433523268900639)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9863636363.636362
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.1300841697859859, 0.1908243246669828)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.21548573138964, 1.817870969263003)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07225851593749831, 1.433659384169882)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9909090909.09091
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.1198626948302195, 0.1099901505538781)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.22334736112941, 1.837070810114424)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07270498950161142, 1.433797221373346)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=9954545454.54546
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.08357894567241606, 0.03505832437781548)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.23122844310362, 1.856297262877559)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07314795424616871, 1.433936935007943)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10000000000
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.02322489447097828, -0.02452609050233704)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.2391243329988, 1.875548873103959)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07358741282713327, 1.43407867986974)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10045454545.4545
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.05501450756033018, -0.06032037853422369)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.24703047430337, 1.89482427696745)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07402337138186596, 1.434222611325782)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10090909090.9091
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.1415881673865424, -0.06710133990604106)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.25493166488526, 1.91412041652242)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.074455873804136, 1.4343688842789)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10136363636.3636
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.2256657839105276, -0.04423014576092038)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.26285392152134, 1.933441264934605)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07488483215806267, 1.43451766181683)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10181818181.8182
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.2976142707076755, 0.004497691988640172)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.27076092973308, 1.952780452577997)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07531036599788608, 1.434669097832873)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10227272727.2727
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.350777288458236, 0.07229998794873152)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.27865785094173, 1.972138632321654)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07573246265811817, 1.434823352829691)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10272727272.7273
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.3820291936859764, 0.1513528403190264)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.28652933904298, 1.991513008291209)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07615118290560143, 1.434980585302307)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10318181818.1818
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.3912784263356777, 0.2343902474672738)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.29439954773925, 2.010908071480467)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07656644951101063, 1.435140960040754)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10363636363.6364
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.3804810348344736, 0.3155507888281541)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.30232082983128, 2.030312760989015)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07697819069989575, 1.435302670795789)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10409090909.0909
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.3526417081519406, 0.3907632809047925)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.31011140767185, 2.049735957524835)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07738686839638982, 1.435469810514339)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10454545454.5455
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.311073169699638, 0.4573438821048412)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.31788222241288, 2.069177790612657)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07779220172190161, 1.435640576965161)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10500000000
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.2589534020820535, 0.5138278142791335)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.32559861356869, 2.088632221394443)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07819434542797474, 1.435815128126302)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10545454545.4545
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.1991131698960856, 0.5595771611862241)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.33326375231502, 2.10810070844603)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07859331222403902, 1.435993627448104)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10590909090.9091
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.1339600851243039, 0.5945078400199354)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.34087105879849, 2.127582962614887)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07898915536851968, 1.436176238251978)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10636363636.3636
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(-0.0655022930649698, 0.618871597563626)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.34841395747998, 2.147078838488503)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07938193223867619, 1.436363122493124)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10681818181.8182
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.004606072846481069, 0.6331164795958696)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.35588563393548, 2.166588310030195)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.07977170437059435, 1.436554442669797)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10727272727.2727
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.07500162848099595, 0.6377945137191807)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.36327905510154, 2.18611147911071)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.08015853750844822, 1.436750361276885)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10772727272.7273
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.1445541092662008, 0.6335066902346016)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.37057881677229, 2.205646642310536)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.08054254088789052, 1.436951039571625)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10818181818.1818
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.2123177417950241, 0.6208716284998823)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.37779435502624, 2.22519808487313)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.080923710253322, 1.437156642107035)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10863636363.6364
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.2774917422610526, 0.6005104544764927)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.38490989490063, 2.244764402623952)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.0813021627192386, 1.437367328376012)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10909090909.0909
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.3393894756891461, 0.5730404733867758)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.39191775269384, 2.264346282948023)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.08167798082448549, 1.437583259230685)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=10954545454.5455
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.3974161758087363, 0.5390746661554979)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.39881791987131, 2.283946597048053)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.08205121061717412, 1.437804597461525)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+			$begin 'DataPoint'
+				Frequency=11000000000
+				DataType='None'
+				$begin 'SMatrix'
+					m=1
+					n=1
+					$begin 'r0'
+						c(0.4510536773397894, 0.4992226795132645)
+					$end 'r0'
+				$end 'SMatrix'
+				$begin 'PortImpedance'
+					n=1
+					$begin 'r0'
+						c(50.40557923688806, 2.303560323242435)
+					$end 'r0'
+				$end 'PortImpedance'
+				$begin 'Gamma'
+					n=1
+					$begin 'r0'
+						c(0.08242206539106244, 1.438031497924567)
+					$end 'r0'
+				$end 'Gamma'
+				$begin 'TerminalTransform'
+					m=1
+					n=1
+					$begin 'r0'
+						c(1, 0)
+					$end 'r0'
+				$end 'TerminalTransform'
+			$end 'DataPoint'
+		$end 'Frequencies'
+		$begin 'Ports'
+			Port(ModalEntryName='Port1', TerminalEntryName='Port1', PortName='Port1', Mode=1, ModeName='+', TerminalName='', ParameterName='', MatrixIndex=0)
+		$end 'Ports'
+		HigherOrderMode=false
+		PortNames('Port1')
+		PortModes(1)
+	$end 'NetworkDataSolution'
+	DeltaNorm=0
+	UniqueId='SetupID=2 SetupVersionID=0 Instance=\'$L=\\\'9.74mm\\\' $Lf=\\\'21.38mm\\\' $Ls=\\\'3.3mm\\\' $W=\\\'9.71mm\\\' $Wf=\\\'4.46mm\\\' $Ws=\\\'1.1mm\\\'\' SolutionID=19 SolutionVersionID=84'
+$end 'Solution'
